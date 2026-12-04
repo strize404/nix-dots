@@ -14,7 +14,6 @@
 
   home.packages = with pkgs; [
     audacity
-    reaper
 
     obs-studio
 
