@@ -15,6 +15,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    ytm-rs = {
+      url = "github:imrayy/ytm-rs-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -28,6 +33,7 @@
       nur,
       home-manager,
       zen-browser,
+      ytm-rs,
       ...
     }@inputs:
     let

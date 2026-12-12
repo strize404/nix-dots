@@ -29,6 +29,9 @@
 
     nix-search-tv
 
+    rustc
+    cargo
+
     obsidian
     ghostty
     qbittorrent

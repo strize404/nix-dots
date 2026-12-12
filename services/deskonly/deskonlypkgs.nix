@@ -5,7 +5,5 @@
     ddcutil
     pavucontrol
 
-    rustc
-    cargo
   ];
 }
