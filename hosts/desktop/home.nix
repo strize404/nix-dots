@@ -33,6 +33,7 @@
 
     beeper
     nur.repos.lonerOrz.helium
+    inputs.ytm-rs.packages.${pkgs.system}.default
     #nur.repos.AusCyber.zen-browser
   ];
 

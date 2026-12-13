@@ -20,7 +20,7 @@
     krita
     
     beeper
-    
+    inputs.ytm-rs.packages.${pkgs.system}.default
     nur.repos.lonerOrz.helium
     # nur.repos.AusCyber.zen-browser
   ];
