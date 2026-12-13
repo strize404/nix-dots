@@ -11,9 +11,6 @@
 
     ./../../modules/universal
     ./../../modules/laponly
-
-    ./../../services/universal
-    ./../../services/laponly
   ];
 
   #enable flakes

@@ -11,9 +11,6 @@
 
     ./../../modules/universal
     ./../../modules/deskonly
-
-    ./../../services/universal
-    ./../../services/deskonly
   ];
 
   #enable flakes
