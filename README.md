@@ -3,7 +3,8 @@
 > [!WARNING]
 > Don’t use it on your machine without first reviewing the configuration and understanding what it will change.
 
-![Demo😋](./wallpapers/showcase/demo.mp4)
+![Desktop](./wallpapers/showcase/demo.webp)
+![Laptop](./wallpapers/showcase/demo2.webp)
 
 ## Hardware notes
 
