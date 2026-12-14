@@ -14,15 +14,12 @@
 
   home.packages = with pkgs; [
     audacity
-
     obs-studio
-
     krita
     
     beeper
     inputs.ytm-rs.packages.${pkgs.system}.default
     nur.repos.lonerOrz.helium
-    # nur.repos.AusCyber.zen-browser
   ];
 
   nixpkgs.config.allowUnfree = true;
@@ -32,8 +29,6 @@
 
   imports = [
     inputs.zen-browser.homeModules.beta
-    #inputs.zen-browser.homeModules.twilight
-    #inputs.zen-browser.homeModules.twilight-official
   ];
 
   programs.zen-browser.enable = true;
