@@ -1,40 +1,20 @@
 { pkgs, ... }:
 
 {
-  programs.firefox.enable = false;
-
   # Enable running of non-nix apps
   programs.nix-ld.enable = true;
 
-  programs = {
-    starship.enable = true;
-    zoxide.enable = true;
-    yazi.enable = true;
-  };
-
   programs.localsend.enable = true;
 
+  services.qbittorrent.enable = true;
+  programs.vlc.enable = true;
+
   environment.systemPackages = with pkgs; [
-    wget
-    atuin
-    lazygit
-    eza
-    fd
-    fzf
-    ripgrep
-    bat
-    btop
-    systemctl-tui
-    unzip
-
-    nix-search-tv
-
     rustc
     cargo
 
     obsidian
     ghostty
-    qbittorrent
 
     nerd-fonts.fira-code
     nerd-fonts.jetbrains-mono

@@ -22,7 +22,7 @@
     };
 
     ytm-rs = {
-      url = "github:imrayy/ytm-rs-flake";
+      url = "github:strize404/ytm-rs-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

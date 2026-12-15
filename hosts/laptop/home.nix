@@ -18,7 +18,7 @@
     krita
     
     beeper
-    inputs.ytm-rs.packages.${pkgs.system}.default
+    inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
     nur.repos.lonerOrz.helium
   ];
 

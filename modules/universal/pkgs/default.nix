@@ -1,9 +1,9 @@
 {
   imports = [
-    ./pkgs.nix
     ./fish.nix
-    ./nh.nix
-    ./nvim.nix
     ./git.nix
+    ./nh.nix
+    ./pkgs.nix
+    ./shell.nix
   ];
 }

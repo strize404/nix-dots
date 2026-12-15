@@ -24,8 +24,8 @@
 
     czkawka
     beeper
+    inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
     nur.repos.lonerOrz.helium
-    inputs.ytm-rs.packages.${pkgs.system}.default
   ];
 
   nixpkgs.config.allowUnfree = true;
