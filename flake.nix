@@ -21,8 +21,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    ytm-rs = {
-      url = "github:strize404/ytm-rs-flake";
+    nur-pkgs = {
+      url = "github:strize404/nur-pkgs";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -34,7 +34,7 @@
       nur,
       home-manager,
       zen-browser,
-      ytm-rs,
+      nur-pkgs,
       ...
     }@inputs:
     let
