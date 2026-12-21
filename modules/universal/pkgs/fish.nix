@@ -40,9 +40,8 @@
     '';
   };
 
-  users.users.youruser = {
+  users.users.strize = {
     shell = pkgs.fish;
-    # isNormalUser = true; etc.
   };
 
   environment.variables = {
@@ -50,5 +49,4 @@
     VISUAL = "nvim";
   };
 
-  i18n.defaultLocale = "en_US.UTF-8";
 }
