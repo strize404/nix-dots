@@ -4,10 +4,10 @@
     enable = true;
 
     shellAliases = {
-      ns  = "nix-search-tv print | fzf --preview 'nix-search-tv preview {}' --scheme history";
       nd  = "nix develop --command fish";
-      inv = "nvim $(fzf -m --preview=\"bat --color=always {}\")";
-      fzf = "fzf -m --preview=\"bat --color=always {}\"";
+      ns = "nix-search-tv print | fzf --preview 'nix-search-tv preview {} | bat --color=always --style=plain' --scheme history";
+      iv = "fzf -m --preview 'bat --color=always {}' --bind 'enter:become(nvim {+})'";
+      fp = "fzf -m --preview 'bat --color=always {}'";
       lt  = "eza -T -L1 --icons";
       ltt = "eza -T -L2 --icons";
       lt3 = "eza -T -L3 --icons";
