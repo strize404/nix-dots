@@ -27,9 +27,6 @@
       set -g @vim_navigator_mapping_up "C-k"
       set -g @vim_navigator_mapping_down "C-j"
       set -g @vim_navigator_mapping_prev ""  # removes the C-\ binding
-      set -g @plugin 'fcsonline/tmux-thumbs'
-      set -g @plugin 'sainnhe/tmux-fzf'
-      set -g @plugin 'wfxr/tmux-fzf-url'
 
       set -g @plugin 'omerxx/catppuccin-tmux' # My fork that holds the meetings script bc I'm lazy af
       set -g @continuum-restore 'on'

@@ -22,6 +22,10 @@
     kdePackages.kdenlive
     davinci-resolve
 
+    filmcraft
+    effectcraft
+    photocraft
+
     czkawka
     beeper
 
@@ -29,6 +33,7 @@
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.aeri
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.audio-relay
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.shutter-encoder
+    inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.synkopa
     nur.repos.lonerOrz.helium
   ];
 
