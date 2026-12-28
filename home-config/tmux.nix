@@ -2,12 +2,13 @@
   programs.tmux = {
     enable = true;
     extraConfig = ''
-      set -g default-terminal "xterm-256color"
-      set -as terminal-overrides ',tmux-256color:RGB'
-      set-option -g terminal-overrides ',xterm-256color:RGB'
+      set -g default-terminal "tmux-256color"
+      set -as terminal-features ",xterm-256color:RGB"
 
       set -g mouse on
       set -g prefix ^u
+      unbind C-b
+      bind C-u send-prefix
       set -g base-index 1              # start indexing windows at 1 instead of 0
       set -g escape-time 0             # zero-out escape time delay
       set -g renumber-windows on       # renumber all windows when any window is closed
@@ -16,11 +17,9 @@
       set -g pane-active-border-style 'fg=magenta,bg=default'
       set -g pane-border-style 'fg=brightblack,bg=default'
 
-      set -g @fzf-url-fzf-options '-p 60%,30% --prompt="   " --border-label=" Open URL "'
-      set -g @fzf-url-history-limit '2000'
       set -g @plugin 'tmux-plugins/tpm'
       set -g @plugin 'tmux-plugins/tmux-sensible'
-      set -g @plugin 'tmux-plugins/tmux-yank'
+
       set -g @plugin 'christoomey/vim-tmux-navigator'
       set -g @vim_navigator_mapping_left "C-Left C-h"  # use C-h and C-Left
       set -g @vim_navigator_mapping_right "C-Right C-l"
@@ -29,8 +28,6 @@
       set -g @vim_navigator_mapping_prev ""  # removes the C-\ binding
 
       set -g @plugin 'omerxx/catppuccin-tmux' # My fork that holds the meetings script bc I'm lazy af
-      set -g @continuum-restore 'on'
-      set -g @resurrect-strategy-nvim 'session'
       set -g @catppuccin_window_left_separator ""
       set -g @catppuccin_window_right_separator " "
       set -g @catppuccin_window_middle_separator " █"
@@ -47,7 +44,6 @@
       set -g @catppuccin_status_fill "icon"
       set -g @catppuccin_status_connect_separator "no"
       set -g @catppuccin_directory_text "#{b:pane_current_path}"
-      set -g @catppuccin_meetings_text "#($HOME/.config/tmux/scripts/cal.sh)"
       set -g @catppuccin_date_time_text "%H:%M"
 
       run '~/.tmux/plugins/tpm/tpm'
