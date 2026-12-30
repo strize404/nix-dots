@@ -13,6 +13,9 @@
     rustc
     cargo
 
+    statix
+    nil
+
     obsidian
     ghostty
 
@@ -25,6 +28,5 @@
     evince # document viewer
     xarchiver # unzip
     loupe # image viewer
-    vlc # OG/better video player
   ];
 }

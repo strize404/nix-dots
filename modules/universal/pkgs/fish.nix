@@ -4,18 +4,18 @@
     enable = true;
 
     shellAliases = {
-      nd  = "nix develop --command fish";
+      nd = "nix develop --command fish";
       ns = "nix-search-tv print | fzf --preview 'nix-search-tv preview {} | bat --color=always --style=plain' --scheme history";
-      iv = "fzf -m --preview 'bat --color=always {}' --bind 'enter:become(nvim {+})'";
+      fv = "fzf -m --preview 'bat --color=always {}' --bind 'enter:become(nvim {+})'";
       fp = "fzf -m --preview 'bat --color=always {}'";
-      lt  = "eza -T -L1 --icons";
+      lt = "eza -T -L1 --icons";
       ltt = "eza -T -L2 --icons";
       lt3 = "eza -T -L3 --icons";
-      c   = "clear";
-      y   = "yazi";
-      nv  = "nvim";
-      lg  = "lazygit";
-      gc  = "git clone";
+      c = "clear";
+      y = "yazi";
+      nv = "nvim";
+      lg = "lazygit";
+      gc = "git clone";
     };
 
     interactiveShellInit = ''
@@ -26,9 +26,11 @@
         nix-shell -p $argv --command fish
       end
 
-      # disable ctrl-i (tab) binding
-      function fish_user_key_bindings
-        bind \ci ""
+      for mode in default insert
+          bind -M $mode alt-c 'clear; commandline -f repaint'
+          bind -M $mode alt-y 'yazi; set fish_bind_mode $fish_bind_mode; commandline -f repaint'
+          bind -M $mode alt-l 'lazygit; set fish_bind_mode $fish_bind_mode; commandline -f repaint'
+          bind -M $mode alt-v "fzf -m --preview 'bat --color=always {}' --bind 'enter:become(nvim {+})'; set fish_bind_mode $fish_bind_mode; commandline -f repaint"
       end
 
       atuin init --disable-up-arrow fish | source

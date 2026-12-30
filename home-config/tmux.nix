@@ -3,7 +3,7 @@
     enable = true;
     extraConfig = ''
       set -g default-terminal "tmux-256color"
-      set -as terminal-features ",xterm-256color:RGB"
+      set -as terminal-features ",xterm-ghostty:RGB"
 
       set -g mouse on
       set -g prefix ^u
