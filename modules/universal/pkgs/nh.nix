@@ -1,5 +1,3 @@
-{ pkg, ... }:
-
 {
   programs.nh.enable = true;
   programs.nh.clean = {

@@ -9,7 +9,6 @@
     };
 
     bat.enable = true;
-    starship.enable = true;
     zoxide.enable = true;
     yazi.enable = true;
     lazygit.enable = true;
@@ -17,9 +16,16 @@
   };
 
   environment.systemPackages = with pkgs; [
-    wget atuin eza fd fzf ripgrep btop
+    wget
+    atuin
+    eza
+    fd
+    fzf
+    ripgrep
+    btop
 
-    systemctl-tui unzip
+    systemctl-tui
+    unzip
 
     nix-search-tv
   ];
