@@ -11,7 +11,6 @@
 
   environment.systemPackages = with pkgs; [
     rustc
-    cargo
 
     statix
     nil
