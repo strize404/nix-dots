@@ -18,7 +18,7 @@
 
     krita
     blender
-    
+
     kdePackages.kdenlive
     davinci-resolve
 
@@ -33,7 +33,6 @@
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.aeri
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.audio-relay
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.shutter-encoder
-    inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.synkopa
     nur.repos.lonerOrz.helium
   ];
 

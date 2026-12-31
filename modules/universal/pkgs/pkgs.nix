@@ -11,9 +11,7 @@
 
   environment.systemPackages = with pkgs; [
     rustc
-
-    statix
-    nil
+    gcc
 
     obsidian
     ghostty

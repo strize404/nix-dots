@@ -63,7 +63,7 @@
 
           XX            XX    XX    XX     XX           XX     XX     XX    XX       XX    XX    XX    XX
           XX        XX     XX   XX     XX     XX      XX   XX      XX    XX     XX       XX        XX   XX
-          XX        XX     XX   XX     XX     XX      XX   XX      XX    XX     XX       XX        XX   XX
+          XX        XX     XX   XX     XX     XX      XX   A-h     A-j   A-k    A-l      XX        XX   XX
           XX        XX     XX   XX     XX     XX      XX   C-h     C-j   C-k    C-l      XX             XX
           XX        XX     XX   XX     XX     XX      XX   XX      XX    XX     XX                      XX         XX
           XX       XX     XX                   XX                 XX           XX                       XX    XX   XX   XX

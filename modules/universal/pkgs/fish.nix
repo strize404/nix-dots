@@ -28,9 +28,9 @@
 
       for mode in default insert
           bind -M $mode alt-c 'clear; commandline -f repaint'
-          bind -M $mode alt-y 'yazi; set fish_bind_mode $fish_bind_mode; commandline -f repaint'
-          bind -M $mode alt-l 'lazygit; set fish_bind_mode $fish_bind_mode; commandline -f repaint'
-          bind -M $mode alt-v "fzf -m --preview 'bat --color=always {}' --bind 'enter:become(nvim {+})'; set fish_bind_mode $fish_bind_mode; commandline -f repaint"
+          bind -M $mode alt-u 'yazi; set fish_bind_mode insert; commandline -f repaint'
+          bind -M $mode alt-l 'lazygit; set fish_bind_mode insert; commandline -f repaint'
+          bind -M $mode alt-v "fzf -m --preview 'bat --color=always {}' --bind 'enter:become(nvim {+})'; set fish_bind_mode insert; commandline -f repaint"
       end
 
       atuin init --disable-up-arrow fish | source
