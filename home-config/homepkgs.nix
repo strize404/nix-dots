@@ -1,5 +1,4 @@
 {
-  config,
   pkgs,
   inputs,
   ...
@@ -11,8 +10,11 @@
     audacity
     obs-studio
     krita
-    
+
     beeper
+    qbittorrent
+    obsidian
+
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.aeri
     nur.repos.lonerOrz.helium
   ];

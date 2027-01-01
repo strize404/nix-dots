@@ -6,7 +6,6 @@
 
   programs = { 
     localsend.enable = true;
-    vlc.enable = true;
   };
 
   environment.systemPackages = with pkgs; [
@@ -14,15 +13,14 @@
     cargo
     gcc
 
-    qbittorrent
-    obsidian
     ghostty
 
     nerd-fonts.jetbrains-mono
 
     # GUI
-    evince # document viewer
     xarchiver # unzip
+    evince # document viewer
     loupe # image viewer
+    celluloid # video player
   ];
 }
