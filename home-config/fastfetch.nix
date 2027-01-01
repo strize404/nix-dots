@@ -31,7 +31,7 @@
           { type = "shell"; key = "├─  Shell"; keyColor = "yellow"; }
           { type = "terminal"; key = "├─  Terminal"; keyColor = "yellow"; }
           { type = "command"; key = "├─ 󰃭 OS Age"; keyColor = "yellow"; text = "echo $(( ($(date +%s) - $(stat -c %W /)) / 86400 )) days"; }
-          { type = "command"; key = "├─ 󰜉 Gens"; keyColor = "yellow"; text = "ls -d /nix/var/nix/profiles/system-*-link | wc -l"; }
+          { type = "command"; key = "├─ 󰜉 Gens"; keyColor = "yellow"; text = "readlink /nix/var/nix/profiles/system | cut -d- -f2"; }
           { type = "uptime"; key = "├─ 󰅐 Uptime"; keyColor = "yellow"; }
           (footer "yellow")
           "break"
