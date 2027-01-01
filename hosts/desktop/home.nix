@@ -13,10 +13,7 @@
   home.stateVersion = "25.05";
 
   home.packages = with pkgs; [
-    audacity
-    obs-studio
 
-    krita
     blender
 
     kdePackages.kdenlive
@@ -27,28 +24,13 @@
     photocraft
 
     czkawka
-    beeper
 
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.lap
-    inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.aeri
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.audio-relay
     inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.shutter-encoder
-    nur.repos.lonerOrz.helium
   ];
-
-  nixpkgs.config.allowUnfree = true;
 
   home.file = {
-  };
-
-  imports = [
-    inputs.zen-browser.homeModules.beta
-  ];
-
-  programs.zen-browser.enable = true;
-  programs = {
-    npm.enable = true;
-    bun.enable = true;
   };
 
   home.sessionVariables = {

@@ -13,28 +13,11 @@
   home.stateVersion = "25.05";
 
   home.packages = with pkgs; [
-    audacity
-    obs-studio
-    krita
-    
-    beeper
-    inputs.nur-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.aeri
-    nur.repos.lonerOrz.helium
   ];
 
   nixpkgs.config.allowUnfree = true;
 
   home.file = {
-  };
-
-  imports = [
-    inputs.zen-browser.homeModules.beta
-  ];
-
-  programs.zen-browser.enable = true;
-  programs = {
-    npm.enable = true;
-    bun.enable = true;
   };
 
   home.sessionVariables = {
